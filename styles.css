@@ -1,0 +1,66 @@
+.heading-indicator-marker,
+.heading-indicator-reading-view :is(h1, h2, h3, h4, h5, h6)::before {
+  color: var(--text-muted);
+  font: inherit;
+  font-weight: inherit;
+  opacity: 0.78;
+  white-space: nowrap;
+}
+
+.heading-indicator-widget {
+  --heading-indicator-gap: 0.35em;
+  display: none;
+  width: 0;
+  max-width: 0;
+  pointer-events: none;
+  vertical-align: baseline;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .heading-indicator-widget {
+  display: inline-block;
+}
+
+.heading-indicator-marker {
+  display: inline-block;
+  transform: translateX(calc(-100% - var(--heading-indicator-gap)));
+}
+
+.heading-indicator-reading-view :is(h1, h2, h3, h4, h5, h6) {
+  position: relative;
+}
+
+.heading-indicator-reading-view h1::before {
+  content: "#";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}
+
+.heading-indicator-reading-view h2::before {
+  content: "##";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}
+
+.heading-indicator-reading-view h3::before {
+  content: "###";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}
+
+.heading-indicator-reading-view h4::before {
+  content: "####";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}
+
+.heading-indicator-reading-view h5::before {
+  content: "#####";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}
+
+.heading-indicator-reading-view h6::before {
+  content: "######";
+  position: absolute;
+  right: calc(100% + 0.35em);
+}

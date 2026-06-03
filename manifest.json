@@ -1,0 +1,9 @@
+{
+  "id": "headings-indicator",
+  "name": "Headings Indicator",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Display heading level markers before headings in Live Preview and Reading view.",
+  "author": "willwang",
+  "isDesktopOnly": false
+}

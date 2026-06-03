@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-headings-indicator",
+  "version": "0.1.0",
+  "description": "Show heading level markers before Obsidian headings.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "headings"
+  ],
+  "author": "willwang",
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/state": "6.5.0",
+    "@codemirror/view": "6.38.6",
+    "@types/node": "^20.19.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.5",
+    "obsidian": "1.13.0",
+    "typescript": "^5.8.3"
+  }
+}
